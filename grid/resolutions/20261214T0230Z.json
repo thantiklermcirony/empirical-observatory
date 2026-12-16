@@ -1,0 +1,11 @@
+{
+  "actual": 85,
+  "capture_record": "captures/20261216T111140128931Z-b8686acf-actual.json",
+  "forecast_id": "20261214T0230Z",
+  "kind": "national_estimated_actual_not_final_or_marginal_emissions",
+  "observed_at": "2026-12-16T11:11:43.392369Z",
+  "raw_sha256": "0d2d03b81a62d9405a2ac717ff9d7b2430e2c4c8122748c317307c2c6a4214e1",
+  "resolved_at": "2026-12-16T11:11:43.392369Z",
+  "target_end": "2026-12-14T03:00:00.000000Z",
+  "target_start": "2026-12-14T02:30:00.000000Z"
+}
