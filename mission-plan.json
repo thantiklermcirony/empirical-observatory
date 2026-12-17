@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "rules_version": "1.0.0",
-  "generated_at": "2026-12-17T01:31:41.875437+00:00",
+  "generated_at": "2026-12-17T07:39:56.173915+00:00",
   "mode": "deterministic evidence triage",
-  "inputs_sha256": "a5479ddc658f88df5b106fa585a6f217b9e67fdb7a7b232ac2688f47d414d798",
+  "inputs_sha256": "0391c61886875183052083b42bcd73a1420a82231d0968df682dcf1cfc863ec1",
   "checks": [
     {
       "id": "recovery-observation-coverage",
@@ -35,7 +35,7 @@
       "id": "grid-availability",
       "state": "review",
       "title": "Inspect missed collection slots",
-      "reason": "4268 scheduled slots are recorded as missed.",
+      "reason": "4280 scheduled slots are recorded as missed.",
       "acceptance": "Determine scheduling/source failure from the archived run records. Keep misses in the denominator.",
       "automatic_action": "Report the failure; never reconstruct an earlier forecast from later historical data."
     }
