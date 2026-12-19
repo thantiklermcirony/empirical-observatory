@@ -1,0 +1,19 @@
+{
+  "collector_sha256": "c8647f54dc8351c99e7a4cf2382aad46f7f0a71efc59682782dd8543a7e6551f",
+  "completed_at": "2026-12-19T01:55:10.777406Z",
+  "errors": [
+    {
+      "message": "Expected one exact target interval, received 0",
+      "phase": "forecast",
+      "type": "ValueError"
+    }
+  ],
+  "forecast_status": "error",
+  "mature_checked": 1,
+  "mature_missing": 0,
+  "new_resolutions": 1,
+  "new_revisions": 0,
+  "nominal_slot": "2026-12-19T01:35:00.000000Z",
+  "run_id": "20261219T015509688151Z-689f7387",
+  "started_at": "2026-12-19T01:55:09.688151Z"
+}
