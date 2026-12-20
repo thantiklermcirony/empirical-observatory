@@ -3087,15 +3087,15 @@
       "value": 128
     }
   ],
-  "generated_at": "2026-12-20T15:34:08.649857Z",
+  "generated_at": "2026-12-20T19:31:44.570848Z",
   "geography": "Great Britain national",
   "health": {
-    "error_count": 13,
-    "expected_run_slots": 4864,
+    "error_count": 14,
+    "expected_run_slots": 4872,
     "forecast_count": 429,
     "last_run": {
       "collector_sha256": "c8647f54dc8351c99e7a4cf2382aad46f7f0a71efc59682782dd8543a7e6551f",
-      "completed_at": "2026-12-20T15:34:08.649857Z",
+      "completed_at": "2026-12-20T19:31:44.570848Z",
       "errors": [
         {
           "message": "Expected one exact target interval, received 0",
@@ -3106,24 +3106,17 @@
       "forecast_status": "error",
       "mature_checked": 1,
       "mature_missing": 0,
-      "new_resolutions": 1,
+      "new_resolutions": 0,
       "new_revisions": 0,
-      "nominal_slot": "2026-12-20T15:05:00.000000Z",
-      "run_id": "20261220T153407682756Z-f39e7e19",
-      "started_at": "2026-12-20T15:34:07.682756Z"
+      "nominal_slot": "2026-12-20T19:05:00.000000Z",
+      "run_id": "20261220T193143678706Z-7df37051",
+      "started_at": "2026-12-20T19:31:43.678706Z"
     },
     "mature_missing_checks": 3,
     "mature_unresolved_count": 1,
-    "observed_run_slots": 442,
+    "observed_run_slots": 443,
     "pending_count": 5,
     "recent_unobserved_slots": [
-      "2026-12-18T09:35:00.000000Z",
-      "2026-12-18T10:05:00.000000Z",
-      "2026-12-18T10:35:00.000000Z",
-      "2026-12-18T11:05:00.000000Z",
-      "2026-12-18T11:35:00.000000Z",
-      "2026-12-18T12:05:00.000000Z",
-      "2026-12-18T12:35:00.000000Z",
       "2026-12-18T13:05:00.000000Z",
       "2026-12-18T13:35:00.000000Z",
       "2026-12-18T14:05:00.000000Z",
@@ -3212,17 +3205,24 @@
       "2026-12-20T13:05:00.000000Z",
       "2026-12-20T13:35:00.000000Z",
       "2026-12-20T14:05:00.000000Z",
-      "2026-12-20T14:35:00.000000Z"
+      "2026-12-20T14:35:00.000000Z",
+      "2026-12-20T15:35:00.000000Z",
+      "2026-12-20T16:05:00.000000Z",
+      "2026-12-20T16:35:00.000000Z",
+      "2026-12-20T17:05:00.000000Z",
+      "2026-12-20T17:35:00.000000Z",
+      "2026-12-20T18:05:00.000000Z",
+      "2026-12-20T18:35:00.000000Z"
     ],
     "resolved_count": 423,
     "revision_count": 0,
-    "run_count": 442,
+    "run_count": 443,
     "slot_interpretation": "Latest nominal UTC slot at actual run start; queued scheduler event times are not reconstructed",
-    "unobserved_run_slots": 4422
+    "unobserved_run_slots": 4429
   },
   "last_capture": "2026-12-18T14:43:53.278360Z",
   "maturity_rule": "first observed non-null national actual at least 48h after target end",
-  "missed": 4422,
+  "missed": 4429,
   "phase": "collector_only",
   "predictive_superiority_claim": false,
   "provenance": "Local capture records; GitHub publication time must be established separately",
