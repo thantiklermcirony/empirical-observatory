@@ -1,0 +1,14 @@
+{
+  "collector_sha256": "c8647f54dc8351c99e7a4cf2382aad46f7f0a71efc59682782dd8543a7e6551f",
+  "completed_at": "2026-12-24T14:46:37.338673Z",
+  "errors": [],
+  "forecast_status": "captured",
+  "mature_checked": 3,
+  "mature_missing": 0,
+  "new_resolutions": 0,
+  "new_revisions": 0,
+  "nominal_slot": "2026-12-24T14:35:00.000000Z",
+  "run_id": "20261224T144636492603Z-70ab0906",
+  "started_at": "2026-12-24T14:46:36.492603Z",
+  "target_id": "20261225T1500Z"
+}
