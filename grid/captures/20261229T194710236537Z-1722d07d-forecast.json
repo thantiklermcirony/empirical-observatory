@@ -1,0 +1,13 @@
+{
+  "bytes": 450,
+  "headers": {
+    "content-type": "application/json",
+    "date": "Tue, 29 Dec 2026 19:47:10 GMT"
+  },
+  "http_status": 200,
+  "kind": "forecast",
+  "raw_sha256": "9aa90c966c676aaa8447ae47c0138842c42fdc93f6daf4993a6bc575bb60b045",
+  "received_at": "2026-12-29T19:47:10.751480Z",
+  "requested_at": "2026-12-29T19:47:10.236732Z",
+  "url": "https://api.carbonintensity.org.uk/intensity/2026-12-30T19:30Z/2026-12-30T21:00Z"
+}

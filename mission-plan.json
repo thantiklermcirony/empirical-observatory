@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "rules_version": "1.0.0",
-  "generated_at": "2026-12-29T12:02:14.858068+00:00",
+  "generated_at": "2026-12-29T19:47:11.707563+00:00",
   "mode": "deterministic evidence triage",
-  "inputs_sha256": "03890ac18bfa89213ea0bd9bf704572b09c1294bb6dac7c8474d72a89ffc292e",
+  "inputs_sha256": "23fb073dd9fb9d52304cbc981c8850aad1c626ff4f8ce2c2ceada161d74a3136",
   "checks": [
     {
       "id": "recovery-observation-coverage",
@@ -27,7 +27,7 @@
       "id": "grid-prospective-evidence",
       "state": "collecting",
       "title": "Accumulate prospective forecast evidence",
-      "reason": "446 mature national outcomes recorded.",
+      "reason": "447 mature national outcomes recorded.",
       "acceptance": "Qualify acquisition, missed-slot accounting and outcome revisions; then specify an independent model comparison before fitting a candidate.",
       "automatic_action": "Collect official forecasts, verify archive integrity and resolve mature estimated actuals. No predictor promotion."
     },
@@ -35,7 +35,7 @@
       "id": "grid-availability",
       "state": "review",
       "title": "Inspect missed collection slots",
-      "reason": "4811 scheduled slots are recorded as missed.",
+      "reason": "4826 scheduled slots are recorded as missed.",
       "acceptance": "Determine scheduling/source failure from the archived run records. Keep misses in the denominator.",
       "automatic_action": "Report the failure; never reconstruct an earlier forecast from later historical data."
     }
