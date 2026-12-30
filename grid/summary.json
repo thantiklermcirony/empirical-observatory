@@ -10,26 +10,10 @@
     "units": "gCO2/kWh"
   },
   "candidate_model": null,
-  "capturedAt": "2026-12-30T17:40:52.195658Z",
+  "capturedAt": "2026-12-30T22:19:28.360826Z",
   "detail": "Collecting NESO forecasts for the first half-hour starting at least 24 hours after receipt. Actuals resolve no earlier than 48 hours after target end. Issued time is our receipt time; no candidate predictor is being evaluated. Missed counts are unobserved nominal run slots, not verified scheduler failures.",
   "evidence": "Local capture records; GitHub publication time must be established separately",
   "forecast_records": [
-    {
-      "actual": 208,
-      "actual_raw_sha256": "303894221a70f831bdfd92d7cfdcf47769b808a9a583237963827015124c9847",
-      "exact_lead_seconds": 87797.320186,
-      "forecast_id": "20261029T0830Z",
-      "issued_at": "2026-10-28T08:06:42.679814Z",
-      "matures_at": "2026-10-31T09:00:00.000000Z",
-      "raw_sha256": "73ee18c370d6c6e567391dab723b1d236ae1c27674fc93647c884e0db482092d",
-      "received_at": "2026-10-28T08:06:42.679814Z",
-      "resolved_at": "2026-10-31T12:56:25.010306Z",
-      "revision_count": 0,
-      "status": "resolved",
-      "target_end": "2026-10-29T09:00:00.000000Z",
-      "target_start": "2026-10-29T08:30:00.000000Z",
-      "value": 161
-    },
     {
       "actual": 218,
       "actual_raw_sha256": "303894221a70f831bdfd92d7cfdcf47769b808a9a583237963827015124c9847",
@@ -2911,17 +2895,17 @@
       "value": 46
     },
     {
-      "actual": null,
-      "actual_raw_sha256": null,
+      "actual": 83,
+      "actual_raw_sha256": "027118eabf47c8967c5ce62ab552e2318ca1f5f50e8bbe776c72bf49f095fe5d",
       "exact_lead_seconds": 87390.763356,
       "forecast_id": "20261228T1900Z",
       "issued_at": "2026-12-27T18:43:29.236644Z",
       "matures_at": "2026-12-30T19:30:00.000000Z",
       "raw_sha256": "947dcbf5514aa07574e450aea5087bf41bf5d54f657268b5ef037ff7504afc0f",
       "received_at": "2026-12-27T18:43:29.236644Z",
-      "resolved_at": null,
+      "resolved_at": "2026-12-30T22:19:28.900016Z",
       "revision_count": 0,
-      "status": "pending",
+      "status": "resolved",
       "target_end": "2026-12-28T19:30:00.000000Z",
       "target_start": "2026-12-28T19:00:00.000000Z",
       "value": 78
@@ -3085,41 +3069,49 @@
       "target_end": "2026-12-31T18:30:00.000000Z",
       "target_start": "2026-12-31T18:00:00.000000Z",
       "value": 103
+    },
+    {
+      "actual": null,
+      "actual_raw_sha256": null,
+      "exact_lead_seconds": 87031.639174,
+      "forecast_id": "20261231T2230Z",
+      "issued_at": "2026-12-30T22:19:28.360826Z",
+      "matures_at": "2027-01-02T23:00:00.000000Z",
+      "raw_sha256": "19dd72029791aff61ad2b0a1ba16d39f829b12dab28a62e15578dbf9e9156410",
+      "received_at": "2026-12-30T22:19:28.360826Z",
+      "resolved_at": null,
+      "revision_count": 0,
+      "status": "pending",
+      "target_end": "2026-12-31T23:00:00.000000Z",
+      "target_start": "2026-12-31T22:30:00.000000Z",
+      "value": 91
     }
   ],
-  "generated_at": "2026-12-30T17:40:52.564235Z",
+  "generated_at": "2026-12-30T22:19:28.914916Z",
   "geography": "Great Britain national",
   "health": {
     "error_count": 19,
-    "expected_run_slots": 5349,
-    "forecast_count": 463,
+    "expected_run_slots": 5358,
+    "forecast_count": 464,
     "last_run": {
       "collector_sha256": "c8647f54dc8351c99e7a4cf2382aad46f7f0a71efc59682782dd8543a7e6551f",
-      "completed_at": "2026-12-30T17:40:52.564235Z",
+      "completed_at": "2026-12-30T22:19:28.914916Z",
       "errors": [],
       "forecast_status": "captured",
       "mature_checked": 1,
       "mature_missing": 0,
       "new_resolutions": 1,
       "new_revisions": 0,
-      "nominal_slot": "2026-12-30T17:35:00.000000Z",
-      "run_id": "20261230T174051996932Z-b3cf72de",
-      "started_at": "2026-12-30T17:40:51.996932Z",
-      "target_id": "20261231T1800Z"
+      "nominal_slot": "2026-12-30T22:05:00.000000Z",
+      "run_id": "20261230T221927983016Z-798ecf46",
+      "started_at": "2026-12-30T22:19:27.983016Z",
+      "target_id": "20261231T2230Z"
     },
     "mature_missing_checks": 3,
     "mature_unresolved_count": 1,
-    "observed_run_slots": 482,
+    "observed_run_slots": 483,
     "pending_count": 11,
     "recent_unobserved_slots": [
-      "2026-12-28T14:35:00.000000Z",
-      "2026-12-28T15:05:00.000000Z",
-      "2026-12-28T15:35:00.000000Z",
-      "2026-12-28T16:05:00.000000Z",
-      "2026-12-28T16:35:00.000000Z",
-      "2026-12-28T17:05:00.000000Z",
-      "2026-12-28T17:35:00.000000Z",
-      "2026-12-28T18:05:00.000000Z",
       "2026-12-28T18:35:00.000000Z",
       "2026-12-28T19:05:00.000000Z",
       "2026-12-28T19:35:00.000000Z",
@@ -3207,29 +3199,29 @@
       "2026-12-30T15:35:00.000000Z",
       "2026-12-30T16:05:00.000000Z",
       "2026-12-30T16:35:00.000000Z",
-      "2026-12-30T17:05:00.000000Z"
+      "2026-12-30T17:05:00.000000Z",
+      "2026-12-30T18:05:00.000000Z",
+      "2026-12-30T18:35:00.000000Z",
+      "2026-12-30T19:05:00.000000Z",
+      "2026-12-30T19:35:00.000000Z",
+      "2026-12-30T20:05:00.000000Z",
+      "2026-12-30T20:35:00.000000Z",
+      "2026-12-30T21:05:00.000000Z",
+      "2026-12-30T21:35:00.000000Z"
     ],
-    "resolved_count": 451,
+    "resolved_count": 452,
     "revision_count": 0,
-    "run_count": 482,
+    "run_count": 483,
     "slot_interpretation": "Latest nominal UTC slot at actual run start; queued scheduler event times are not reconstructed",
-    "unobserved_run_slots": 4867
+    "unobserved_run_slots": 4875
   },
-  "last_capture": "2026-12-30T17:40:52.195658Z",
+  "last_capture": "2026-12-30T22:19:28.360826Z",
   "maturity_rule": "first observed non-null national actual at least 48h after target end",
-  "missed": 4867,
+  "missed": 4875,
   "phase": "collector_only",
   "predictive_superiority_claim": false,
   "provenance": "Local capture records; GitHub publication time must be established separately",
   "records": [
-    {
-      "actual": 208,
-      "end": "2026-10-29T09:00:00.000000Z",
-      "forecast": 161,
-      "issuedAt": "2026-10-28T08:06:42.679814Z",
-      "leadHours": 24.38814449611111,
-      "start": "2026-10-29T08:30:00.000000Z"
-    },
     {
       "actual": 218,
       "end": "2026-10-29T16:00:00.000000Z",
@@ -4671,7 +4663,7 @@
       "start": "2026-12-28T14:00:00.000000Z"
     },
     {
-      "actual": null,
+      "actual": 83,
       "end": "2026-12-28T19:30:00.000000Z",
       "forecast": 78,
       "issuedAt": "2026-12-27T18:43:29.236644Z",
@@ -4757,9 +4749,17 @@
       "issuedAt": "2026-12-30T17:40:52.195658Z",
       "leadHours": 24.318834539444445,
       "start": "2026-12-31T18:00:00.000000Z"
+    },
+    {
+      "actual": null,
+      "end": "2026-12-31T23:00:00.000000Z",
+      "forecast": 91,
+      "issuedAt": "2026-12-30T22:19:28.360826Z",
+      "leadHours": 24.17545532611111,
+      "start": "2026-12-31T22:30:00.000000Z"
     }
   ],
-  "resolved": 451,
+  "resolved": 452,
   "schema_version": 1,
   "source": "https://carbonintensity.org.uk/",
   "status": "collecting",
