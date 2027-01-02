@@ -1,0 +1,28 @@
+{
+  "attribution": {
+    "description": "Official national carbon-intensity forecasts and estimated actuals; collector maintained independently",
+    "endorsement": "No provider endorsement or affiliation is implied",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "provider": "National Energy System Operator (NESO)",
+    "source": "https://carbonintensity.org.uk/",
+    "terms": "https://github.com/carbon-intensity/terms",
+    "units": "gCO2/kWh"
+  },
+  "capture_record": "captures/20270102T080933029082Z-df250d10-forecast.json",
+  "evidence": "local receipt clock; public pre-outcome commitment not established by this file",
+  "exact_lead_seconds": 87626.61898,
+  "forecast_id": "20270103T0830Z",
+  "issued_at": "2027-01-02T08:09:33.381020Z",
+  "matures_at": "2027-01-05T09:00:00.000000Z",
+  "nominal_run_slot": "2027-01-02T08:05:00.000000Z",
+  "provider": "NESO",
+  "provider_issued_at": null,
+  "raw_sha256": "ff1ca83f8f6d415e3246a8000dfdc73f8e3db5e82d02d8fd09c1f6eb87eae2cb",
+  "received_at": "2027-01-02T08:09:33.381020Z",
+  "schema_version": 1,
+  "target_end": "2027-01-03T09:00:00.000000Z",
+  "target_start": "2027-01-03T08:30:00.000000Z",
+  "units": "gCO2/kWh",
+  "value": 102
+}
